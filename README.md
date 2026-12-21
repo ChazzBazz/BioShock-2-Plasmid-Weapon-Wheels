@@ -11,8 +11,8 @@ Does not replace any game files. It works by running the game's own wheel comman
 
 ## Requirements
 
-- BioShock 2 (2010), **Steam version**. The mod checks the game's code at start-up and does nothing if it does not match
-  (for example on other versions), so it cannot change anything on a build it was not made for.
+- BioShock 2 (2010), **Steam version**. Tested in English. Other languages and regions should work but haven't been tested.
+- The mod checks the game's code at start-up and does nothing if it does not match so it cannot change anything on a build it was not made for.
 - [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader) (any of its file names).
 
 ## Install
