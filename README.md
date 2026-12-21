@@ -13,15 +13,15 @@ Does not replace any game files. It works by running the game's own wheel comman
 
 - BioShock 2 (2010), **Steam version**. Tested in English. Other languages and regions should work but haven't been tested.
 - The mod checks the game's code at start-up and does nothing if it does not match so it cannot change anything on a build it was not made for.
-- [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader) (any of its file names).
+- [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader) A 32bit version, mod was built using dinput8.dll
 
 ## Install
 
-1. Install Ultimate ASI Loader next to `Bioshock2.exe` if you have not already.
-2. Put `WheelMouse.asi` and `WheelMouse.ini` next to `Bioshock2.exe` (or in the folder your ASI loader loads from).
+1. Install Ultimate ASI Loader next to `Bioshock2.exe` in steamapps\common\BioShock 2\SP\Builds\Binaries
+2. Put `WheelMouse.asi` and `WheelMouse.ini` next to `Bioshock2.exe`
 3. Start the game.
 
-Uninstall: delete `WheelMouse.asi` and `WheelMouse.ini`.
+Uninstall: delete `WheelMouse.asi` and `WheelMouse.ini` and the ASI Loader
 
 ## Settings
 
