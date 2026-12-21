@@ -14,14 +14,19 @@ if errorlevel 1 goto novs
 
 :build
 echo Building 32-bit WheelMouse.asi ...
-cl /nologo /O2 /MT /LD /EHsc WheelMouse.cpp /link /OUT:WheelMouse.asi user32.lib
-if errorlevel 1 (
-  echo.
-  echo BUILD FAILED. Copy the error lines above and send them over.
-) else (
-  echo.
-  echo Build finished: WheelMouse.asi is in this folder.
-)
+rc /nologo WheelMouse.rc
+if errorlevel 1 goto failed
+cl /nologo /O2 /MT /LD /EHsc WheelMouse.cpp WheelMouse.res /link /OUT:WheelMouse.asi user32.lib
+if errorlevel 1 goto failed
+echo.
+echo Build finished: WheelMouse.asi is in this folder.
+goto done
+
+:failed
+echo.
+echo BUILD FAILED. Copy the error lines above and send them over.
+
+:done
 pause
 goto :eof
 

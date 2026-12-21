@@ -27,7 +27,7 @@
 #include <stdarg.h>
 #include <math.h>
 
-#define WHEELMOUSE_VERSION "1.0.0-dev3"
+#define WHEELMOUSE_VERSION "1.0.0"
 
 #define IMG_BASE        0x10900000u
 #define A_PROCESSEVENT  0x10D246D0u
