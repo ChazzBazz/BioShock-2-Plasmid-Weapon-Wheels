@@ -43,8 +43,15 @@ Pick wheel keys that are not already used for something in the game's controls, 
 
 ## Building from source
 
-The source is one file, `WheelMouse.cpp`. You need Visual Studio with the C++ tools (the free Community edition is fine).
-Run `build_wheelmouse.bat` (it builds the 32-bit `WheelMouse.asi` with `cl /O2 /MT /LD /EHsc`).
+You only need this if you want to build `WheelMouse.asi` yourself instead of using the release.
+
+1. Click the green **Code** button on this page, then **Download ZIP**, and unzip it.
+2. Install [Visual Studio Community](https://visualstudio.microsoft.com/vs/community/) (free) and tick the
+   **Desktop development with C++** workload in the installer.
+3. Double-click `build_wheelmouse.bat`. It finds Visual Studio and builds the 32-bit `WheelMouse.asi` in the same folder.
+
+Your build will not have the same SHA-256 as the release file (builds embed small details such as a timestamp),
+but it is built from the same source.
 
 ## What it does (for anyone who wants to check)
 
