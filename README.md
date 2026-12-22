@@ -9,6 +9,10 @@ WheelMouse is an ASI plugin that lets you open either wheel with a key and pick 
 
 Does not replace any game files. It works by running the game's own wheel commands usually reserved for a controller.
 
+Playing BioShock 2 Remastered? Use [WheelMouseHD](https://github.com/ChazzBazz/BioShock-2-Remastered-Plasmid-Weapon-Wheels) instead.
+
+**Code written by Claude, directed/tested by a human**
+
 ## Requirements
 
 - BioShock 2 (2010), **Steam version**. Tested in English. Other languages and regions should work but haven't been tested.
