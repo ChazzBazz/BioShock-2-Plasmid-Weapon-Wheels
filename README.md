@@ -7,6 +7,8 @@ WheelMouse is an ASI plugin that lets you open either wheel with a key and pick 
 - **Move the mouse** towards the slice you want.
 - **Release** the key to choose it.
 
+The prompts next to the open wheel show your own keys instead of Xbox buttons.
+
 Does not replace any game files. It works by running the game's own wheel commands usually reserved for a controller.
 
 Playing BioShock 2 Remastered? Use [WheelMouseHD](https://github.com/ChazzBazz/BioShock-2-Remastered-Plasmid-Weapon-Wheels) instead.
@@ -42,8 +44,11 @@ wheel opens, so you can edit it while the game runs.
 | `HoldDelayMs` | 0 | Hold time before the wheel opens (so a quick tap does nothing) |
 | `MouseFixKey` | NONE | Optional: removes the game's mouse acceleration and smoothing after a load |
 | `InjectBioAmmoKey` | NONE | Optional: key that injects an EVE hypo |
+| `KeyPrompts` | 1 | Shows your own keys in the prompts next to an open wheel (0 = leave the game's prompts alone) |
 
 Pick wheel keys that are not already used for something in the game's controls, or unbind them there first.
+
+The side mouse buttons and number pad have no picture in the game, so their prompts show as text, like [MOUSE 5].
 
 ## Building from source
 
@@ -63,6 +68,8 @@ but it is built from the same source.
   expected ones. If anything differs, it does nothing.
 - If they match, it hooks those three game functions. It uses them to find the game's player controller and HUD, and to
   run the game's own wheel commands (`OpenAbilityMenu`, `OpenWeaponMenu`, `CloseAbilityMenu`, `CloseWeaponMenu`).
+- For the prompts, it looks up which keys you have bound in the game and changes the text next to the open wheel. This uses
+  one more hook with its own check: if that part of the game does not match, only the prompts are switched off.
 - It reads the wheel keys with `GetAsyncKeyState`, only while the game is in front.
 - A low-level mouse hook adds up mouse movement, and that is used only while a wheel is open.
 - Nothing is recorded, saved or sent anywhere.
